@@ -98,7 +98,7 @@ if __name__ == "__main__":
     print(f"✅ Veri kümesi yüklendi: {len(dataset)} kayıt")
 
     # Test görseli yolu 
-    test_image = r"C:\Users\ARIFENESKARAHAN\Desktop\GLMC_Project\test\test.jpg"
+    test_image = r"\GLMC_Project\test\test.jpg"
 
     # Test görselini analiz et ve yüzü göster
     analyze_test_image(test_image, dataset)
